@@ -9,9 +9,9 @@ from email.mime.multipart import MIMEMultipart
 
 
 def send_email_alert():
-    sender_email = "amankhanak4017@gmail.com"          
-    sender_password = "vtko yirg bnia whmc"          
-    receiver_email = "amanlala40443@gmail.com"    
+    sender_email = "seendeerrrr..maillll"          
+    sender_password = "aaapp password"          
+    receiver_email = "addddresss"    
 
     subject = "🚨 Motion Detected Alert!"
     message = "Motion detected by your camera! Please check immediately."
